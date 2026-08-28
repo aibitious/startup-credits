@@ -1,0 +1,71 @@
+schema_version: sourcey.entity-authoring/v1alpha1
+entity:
+  entity_id: ent_01m1434mf18f97734m7dy8w25s
+  slug: nmt-security
+  slug_aliases: []
+  name: NMT Security
+  domains:
+    - value: nmtsecurity.com
+      role: primary
+      valid_from: 2026-08-21T18:56:00.000Z
+  category: auth-security
+profile:
+  description: NMT Security provides cyber-risk, attack-surface, risk-management, and compliance tools for startups and regulated enterprises.
+  links:
+    site: https://nmtsecurity.com
+sources:
+  - source_id: src_b1b1b75fc5703c9379abcd32533590aeb413dca64bfe5058bee13ef9f1f272fa
+    url: https://nmtsecurity.com/startups
+programs:
+  - program_id: prg_01m1434mf26b6jjcwv2yhjse6p
+    program_slug: nmt-security-free-for-startups
+    program_slug_aliases: []
+    title: NMT Security Free for Startups
+    summary: NMT Security provides qualifying early-stage startups with a free security essentials package for enterprise security and compliance readiness.
+    source_ids:
+      - src_b1b1b75fc5703c9379abcd32533590aeb413dca64bfe5058bee13ef9f1f272fa
+offers:
+  - offer_id: off_01m1434mf23nrp28ek9z0y7q0s
+    program_id: prg_01m1434mf26b6jjcwv2yhjse6p
+    offer_slug: free-startup-security-essentials
+    offer_slug_aliases: []
+    title: Free Startup Security Essentials
+    summary: Qualifying startups receive a security policy pack, continuous attack-surface management, a risk registry, and a compliance starter at no cost.
+    lifecycle:
+      status: active
+      effective_from: 2026-08-21T18:56:00.000Z
+    economics:
+      benefits:
+        - benefit_id: ben_01
+          description: Free security policy pack, continuous attack-surface management, risk registry, and compliance starter.
+          kind: free-service
+          service: NMT Security startup essentials
+      consideration:
+        kind: none
+    eligibility:
+      rule:
+        kind: all
+        rules:
+          - criterion_id: cri_01
+            kind: manual
+            reason: external-verification
+            statement: The applicant is an early-stage startup, typically from pre-seed through Series A.
+          - criterion_id: cri_02
+            kind: manual
+            reason: external-verification
+            statement: The startup builds for or sells to enterprise customers.
+          - criterion_id: cri_03
+            kind: manual
+            reason: vendor-discretion
+            statement: NMT Security confirms eligibility before setting up the free workspace.
+    roles:
+      terms_authority_entity_id: ent_01m1434mf18f97734m7dy8w25s
+      access_operator_entity_id: ent_01m1434mf18f97734m7dy8w25s
+    access:
+      availability: public
+      method: form
+      url: https://nmtsecurity.com/startups
+      instructions: Submit the startup application; NMT Security confirms eligibility and provisions the free workspace.
+    terms_url: https://nmtsecurity.com/startups
+    source_ids:
+      - src_b1b1b75fc5703c9379abcd32533590aeb413dca64bfe5058bee13ef9f1f272fa
